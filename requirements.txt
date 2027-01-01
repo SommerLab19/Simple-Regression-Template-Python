@@ -1,0 +1,15 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.14
+matplotlib>=3.9
+scikit-learn>=1.5
+statsmodels>=0.14.4
+jupyterlab>=4.2
+ipywidgets>=8.1
+xgboost>=2.1
+catboost>=1.2.8
+mlxtend>=0.23
+# Tests
+pytest>=8.0
+nbclient>=0.10
+nbformat>=5.10
